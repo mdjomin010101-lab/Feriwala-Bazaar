@@ -1,0 +1,24 @@
+{
+  "name": "Feriwala Bazaar",
+  "short_name": "Feriwala",
+  "description": "Buy and sell second-hand items from local sellers. Post your listing for just 50 taka.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0284c7",
+  "theme_color": "#0284c7",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
